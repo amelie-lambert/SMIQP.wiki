@@ -5,7 +5,7 @@
 
 <div> 
          <p><a href="#scope"> SMIQP </a> </p>
-<p><a href="#soft"> Spftware</a> </p>
+<p><a href="#soft"> Software</a> </p>
 <p><a href="#install"> Installation</a> </p> 
       <p><a href="#Format">Files format</a> </p> 
   <p><a href="#References"> References</a> </p>
