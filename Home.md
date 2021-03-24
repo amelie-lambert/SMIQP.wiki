@@ -50,7 +50,7 @@ Authors of the code and project manager: Amélie Lambert. <br/>
 <hr width="100%">
 
  <p><a name="install"></a> <b>Installation </b></p>
-For installation (from sources) instruction see INSTALL file. More information on SMIQP installation and usage can be found <a href="install.html"> here </a>, or you can download a <a href="tutorial_smiqp.pdf" > short tutorial </a>. </a> <br/>
+For installation (from sources) instruction see INSTALL file. More information on SMIQP installation and usage can be found <a href="install.html"> here </a>, or you can download a <a href="http://cedric.cnam.fr/~lamberta/smiqp/tutorial_smiqp.pdf" > short tutorial </a>. </a> <br/>
    
 
 <hr width="100%">
